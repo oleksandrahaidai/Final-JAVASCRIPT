@@ -1,0 +1,151 @@
+body {
+    width: 100vw;
+    height: 100vh;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    gap: 30px;
+}
+/*--------------------------Users page-----------------------*/
+.users-container {
+    margin: 40px 0 0 150px;
+    background: white;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: start;
+    gap: 30px;
+}
+
+.user {
+    width: 800px;
+    height: 130px;
+    margin-bottom:10px;
+    background: #669e9e;
+    border: 1px solid #040505;
+    border-radius: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 15px;
+    font-size: 34px;
+}
+
+p {
+    margin: 0;
+}
+
+.button-1 {
+    width: 150px;
+    height: 30px;
+    border-radius: 7px;
+    font-size: 20px;
+    background: #8fbc99;
+}
+/*---------------------------User details page_____________________________*/
+.userDetails-container {
+    margin-top: 30px;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 30px;
+}
+.user-details {
+    width: 500px;
+    height: 490px;
+    background: #927cb3;
+    border: 1px solid black;
+    border-radius: 10px;
+    font-size: 20px;
+    display: flex;
+    justify-content: start;
+    padding-left: 40px;
+
+}
+
+.button-2 {
+    width: 90%;
+    height: 30px;
+    border-radius: 7px;
+    font-size: 20px;
+    background: #8fbc99;
+}
+
+/*----------------------------Posts of current user--------------------------*/
+.posts-container {
+    display: flex;
+    justify-content: start;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    margin-left: 95px;
+}
+
+.post-block {
+    width: 328px;
+    height: 120px;
+    background: #b68986;
+    border: 1px solid black;
+    border-radius: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.post-title {
+    width: 90%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    font-size: 18px;
+    text-align: center;
+}
+
+.button-3 {
+    width: 150px;
+    height: 30px;
+    border-radius: 7px;
+    font-size: 20px;
+    background: #8fbc99;
+}
+
+/*-----------------------------------Post details page---------------------------------*/
+.post-details {
+    margin-top: 30px;
+    width: 570px;
+    height: 270px;
+    background: #688995;
+    border: 1px solid black;
+    border-radius: 10px;
+    font-size: 20px;
+    display: flex;
+    justify-content: start;
+    padding-left: 40px;
+}
+
+.comments-container {
+    margin-left: 30px;
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.comment {
+    width: 410px;
+    height: 140px;
+    background: #9c7ea6;
+    border: 1px solid black;
+    border-radius: 10px;
+    text-align: start;
+    padding: 20px;
+    font-size: 18px;
+}
+

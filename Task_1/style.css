@@ -1,0 +1,83 @@
+*{
+    margin: 0;
+    padding: 0;
+    list-style-type: none;
+}
+
+body{
+    background-color: #426b8c;
+    display: flex;
+    justify-content: center;
+    padding-top: 80px;
+
+}
+
+.container {
+    width:550px;
+    height: 410px;
+    background-color: white;
+    padding: 40px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+label {
+    display: block;
+}
+
+.form-wrapper {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.list-wrapper {
+    display: flex;
+    flex-direction: column;
+}
+
+.list-name {
+    margin: 0;
+}
+
+#f1 input {
+   width: 365px;
+   margin-right: 45px;
+  }
+
+.list-block {
+    display: flex;
+    justify-content: flex-start;
+    gap: 45px;
+}
+
+.list {
+    width: 370px;
+    height: 285px;
+    border: 1px solid black;
+}
+
+.buttons {
+    display: flex;
+    flex-direction:column;
+    gap: 10px;
+}
+.sort {
+    width: 100px;
+    height: 22px;
+}
+.del {
+    margin-top: 10px;
+    width: 60px;
+    height: 22px;
+}
+
+.not-valid {
+    border: 1px solid red
+}
+
+.selected {
+    color: green;
+    cursor: pointer;
+}
